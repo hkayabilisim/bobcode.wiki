@@ -1,6 +1,12 @@
 # Prerequisites
 * C Compiler
-* FFTW3 library and headers
+##  FFTW3 library and headers
+* wget http://fftw.org/fftw-3.3.8.tar.gz
+* tar zxvf fftw-3.3.8.tar.gz  
+* cd fftw-3.3.8
+* ./configure 
+* make
+* sudo make install
 
 # Compiling
 * git clone https://github.com/hkayabilisim/bobcode.git
